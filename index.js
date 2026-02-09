@@ -6,10 +6,18 @@ app.get('/', (req, res) => {
   res.send('Hello World!')
 })
 
-const lista = ['Rick Sanches','Morty Swith','Beth Smith']
+const lista = ['Rick Sanchez','Morty Swith','Beth Smith']
 
 app.get('/personagens',(req, res) => {
   res.send(lista)
+})
+
+app.get('/personagens/:id',(req, res) => {
+  const id = req.params.id;
+
+  const personagem = lista[id - 1]
+
+  res.send(personagem)
 })
 
 app.listen(3000, () => {
