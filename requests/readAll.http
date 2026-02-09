@@ -1,1 +1,1 @@
-http://localhost:300/personagens
+GET http://localhost:3000/personagens
