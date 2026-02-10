@@ -37,6 +37,7 @@ No termina, execute o código
 ´´´bash
 node --watch index.js
 ´´´
-
 ele roda e reinicia sozinho quando o código muda.
+
+No final, para encerrar a execução, basta digitar no terminal ctrl+c
  -->
