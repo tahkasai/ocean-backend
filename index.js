@@ -47,6 +47,15 @@ app.put('/personagens/:id',(req,res) => {
   res.send('Nome atualizado com sucesso!')
 })
 
+// DELETE delete
+app.delete('/personagens/:id',(req,res) => {
+  const id = req.params.id
+
+  lista.splice(id-1,1)
+
+  res.send("Personagem removido com sucesso!")
+})
+
 app.listen(3000, () => {
   console.log('Server is running on http://localhost:3000')
 }) // o app.listen tem que ser a última coisa da aplicação
