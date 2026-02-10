@@ -4,7 +4,7 @@ Projeto desenvolvido durante o **Curso de Back-end com Node.js e Express**, ofer
 
 ## Sobre o Projeto 📌
 
-Esta aplicação consiste em uma **API RESTful** desenvolvida com **Node.js** e **Express**, simulando um CRUD de personagens a partir da **API pública de Rick and Morty**.
+Esta aplicação consiste em uma **API RESTful** desenvolvida com **Node.js** e **Express**, simulando um CRUD de personagens <!--a partir da **API pública de Rick and Morty**-->. 
 
 O objetivo do projeto é consolidar conhecimentos em:
 - Estruturação de projetos back-end
@@ -17,7 +17,7 @@ O objetivo do projeto é consolidar conhecimentos em:
 - **Node.js** - ambiente que permite rodar JavaScript fora do navegador.
 - **Express** - é um framework do Node.js que facilita a criação de servidores e APIs. Ele ajuda a lidar com requisições (GET, POST, etc.), Organizar rotas e Enviar respostas para o front-end.
 - **JavaScript** - Linguagem de programação.
-- [**Rick and Morty API**](https://rickandmortyapi.com)
+<!-- - [**Rick and Morty API**](https://rickandmortyapi.com) -->
 
 ## Endpoints da API 🔗
 
@@ -29,7 +29,7 @@ O objetivo do projeto é consolidar conhecimentos em:
 | PUT | `/personagens/:id` | Atualiza um personagem |
 | DELETE | `/personagens/:id` | Remove um personagem |
 
-## Demonstração 💻
+<!-- ## Demonstração 💻 -->
 
 <!-- 
 ## Como executar?
